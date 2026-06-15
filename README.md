@@ -1,4 +1,14 @@
+<div align="center">
+
 # booth-krw 💴➡️🇰🇷
+
+### 👉 [**⬇️ 지금 설치하기 ⬇️**](https://github.com/Kamilake/booth-krw/raw/main/booth-krw.user.js) 👈
+
+[![지금 설치하기](https://img.shields.io/badge/⬇️_지금_설치하기-Tampermonkey-00485B?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://github.com/Kamilake/booth-krw/raw/main/booth-krw.user.js)
+
+<sub>Tampermonkey / Violentmonkey 가 깔려 있으면 위 버튼을 누르는 순간 설치 화면이 짠 하고 떠요! 🎉</sub>
+
+</div>
 
 [BOOTH](https://booth.pm) 의 JPY 가격 옆에 한국 원화(KRW) 환산 금액을 살포시 같이 보여주는 [Tampermonkey](https://www.tampermonkey.net/) / [Violentmonkey](https://violentmonkey.github.io/) 유저스크립트예요! ✨
 
@@ -20,7 +30,7 @@
 ## 어떻게 깔아요? 🛠️
 
 1. 브라우저에 [Tampermonkey](https://www.tampermonkey.net/) (또는 Violentmonkey) 확장을 먼저 설치해요!
-2. [`booth-krw.user.js`](booth-krw.user.js) 파일을 **Raw** 보기로 열면 확장이 "설치할래?" 하고 물어봐요
+2. 위쪽의 [**⬇️ 지금 설치하기**](https://github.com/Kamilake/booth-krw/raw/main/booth-krw.user.js) 버튼을 누르면 확장이 "설치할래?" 하고 물어봐요 (직접 [`booth-krw.user.js`](booth-krw.user.js) 를 Raw 로 열어도 똑같아요!)
 3. 설치하고 [booth.pm](https://booth.pm) 에 들어가면 가격 옆에 원화가 짠 하고 나타나요!
 
 ## 환율은 어디서 가져와요? 💱
