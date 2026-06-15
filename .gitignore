@@ -1,0 +1,9 @@
+# OS / 에디터 잡파일
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# 개발 중 참고용으로 저장한 BOOTH 페이지 덤프 (저장소에는 포함하지 않음)
+*.htm
+*_files/
